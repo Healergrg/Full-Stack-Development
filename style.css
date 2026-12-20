@@ -1,0 +1,270 @@
+/*whole page*/
+body{
+	margin: 0;
+	font-family:arial, sans-serif;
+	background-color: #f4f6f9;
+	color: #333;
+	line-height: 1.6;
+}
+
+
+
+/*making img fit their box*/
+img{
+	max-width: 100%;
+	height: auto;
+}
+
+
+/*Header*/
+header{
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	background-color: #1e3a8a;
+	color: white;
+	padding: 15px 30px;
+}
+
+/*making logo small*/
+header img{
+	width: 150px;
+}
+
+/*navbar */
+nav ul{
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 20px;
+	list-style: none;
+	margin: 0;
+	padding: 10px;
+	background-color: #3b82f6;
+}
+
+/*the link themselve*/
+nav a{
+	color: white;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+/*Space around each section*/
+section{
+	padding: 20px 30px;
+}
+
+/*card group: put in a row*/
+.card-group{
+	display: flex ;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+.card{
+	flex:1;
+	min-width: 220px;
+	max-width: 320px;
+	background-color: white ;
+	border-radius: 10px;
+	padding: 15px;
+	box-shadow: 0 2px 8px rgb(0, 0, 0, 0.1);
+}
+
+/*making all card picture the same height*/
+.card img {
+	width: 100%;
+	height: 150px;
+	object-fit: cover;
+	border-radius: 8px;
+}
+
+/*Start learning link making similar to button */
+.card a,.resource a{
+	display:inline-block;
+	background-color: #1e3a8a;
+	color: white;
+	padding: 8px 15px;
+	border-radius: 5px;
+	text-decoration: none;
+}
+
+.card a, .resource a:hover{
+	background-color: #3b82f6;
+}
+
+/*page layout : main plus sidebar*/
+.container{
+	display: grid;
+	grid-template-columns: 3fr 1fr;
+	gap:20px;
+	padding: 20px;
+}
+
+/*sidebar*/
+aside{
+	background-color: white;
+	padding: 15px;
+	border-radius:10px;
+	border-left: 5px solid #1e3a8a;
+}
+
+
+/*Resource card in a grid*/
+.resource-grid{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 15px;
+}
+
+/*each resource card*/
+.resource{
+	background-color: white;
+	padding: 15px;
+	border-radius: 10px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/*grid item spanning*/
+.resource:first-child{
+	grid-column: span 2;
+}
+
+/*tablet(screens 1024px or smaller*/
+@media (max-width: 1024px){
+	/*resource:3 columns became 2*/
+	.resource-grid{
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+/*Phone screens 600px or smaller*/
+@media(max-width: 600px){
+	/*main plus sidebar: 2 columns become 1 (sidebar goes underneat*/
+	.container{
+		grid-template-columns: 1fr;
+	}
+	/*resource: 1 column*/
+	.resource-grid{
+		grid-template-columns: 1fr;
+	}
+	/*MDN NO LONGER SOAN 2 COLUMNS (there's only 1 now */
+	.resource:first-child{
+		grid-column: span 1;
+	}
+
+	/*nav links stacked top to bottom*/
+	nav ul {
+		flex-direction: column ;
+		align-items: center;
+		gap: 10px;
+	}
+	/*header: logo on top, text underneath all center*/
+	header{
+		flex-direction: column;
+		text-align: center;
+	}
+	/*less side space on small screens*/
+	section{
+		padding:15px;
+	}
+}
+ .card span{
+	display: block;
+	font-size: 14px;
+	color: #1e3a8a;
+	font-weight: bold;
+	margin-bottom: 10px;
+}
+
+footer {
+	text-align: center;         
+	background-color: #1e3a8a;   
+	color: white;
+	padding: 20px;               
+	margin-top: 30px;            
+}
+/* ===== Add / Edit form ===== */
+.form-page { max-width: 600px; margin: 30px auto; padding: 0 20px; }
+.form-page form { display: flex; flex-direction: column; gap: 12px; }
+.form-page label { display: flex; flex-direction: column; gap: 4px; font-weight: bold; }
+.form-page input, .form-page textarea, .form-page select {
+	padding: 8px; border: 1px solid #ccc; border-radius: 6px; font-size: 16px;
+}
+.form-page button {
+	padding: 10px; border: none; border-radius: 6px;
+	background-color: #1e3a8a; color: white; font-size: 16px; cursor: pointer;
+}
+.errors { background-color: #fde2e2; color: #9b1c1c; padding: 8px 12px; border-radius: 6px; margin: 4px 0; }
+
+.search-form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.search-form input, .search-form select { padding: 8px; border: 1px solid #ccc; border-radius: 6px; }
+.search-form button { padding: 8px 16px; border: none; border-radius: 6px; background-color: #1e3a8a; color: white; cursor: pointer; }
+
+/* ===== Page links ===== */
+.pagination { display: flex; gap: 6px; margin-top: 20px; }
+.pagination a { padding: 6px 12px; border: 1px solid #1e3a8a; border-radius: 6px; text-decoration: none; color: #1e3a8a; }
+.pagination a.active, .pagination a:hover { background-color: #1e3a8a; color: white; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
