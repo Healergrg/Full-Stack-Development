@@ -1,18 +1,17 @@
-# Gurung Academy – Week 2
+# Gurung Academy – Week 4
 
-A student learning platform (5CS045 Full Stack Web Development), upgraded from HTML/CSS to PHP.
+Student learning platform connected to a MySQL database with PHP (PDO).
 
 ## Features
+- Courses and announcements loaded from the database
+- Add, edit and delete courses (CRUD)
+- Secure image upload (type check, 2 MB limit, random file names)
+- Search by title, filter by level, and pagination
 
-- Course cards stored in a PHP array and printed with `foreach`
-- `array_filter`, `array_map` and `array_reduce` for beginner courses, a summary list and total study time
-- Reusable functions in `functions.php`; data in `database.php`
-- Page split into `header.php`, `main.php` and `footer.php`
+## Files
+- `connect.php` – database connection (PDO)
+- `index.php` – loads data, search, filter, pagination
+- `add.php`, `edit.php`, `delete.php` – CRUD pages
+- `header.php`, `main.php`, `footer.php` – page parts
 
-## Run
-
-```bash
-php -S localhost:8000
-```
-
-Open <http://localhost:8000>.
+Note: `config.php` (database password) is not uploaded to GitHub.
